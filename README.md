@@ -11,8 +11,8 @@ ________________________________________
 •	Optional: Wireless Router, Server, Cloud
 ________________________________________
 # Network Topology Diagram
+<img width="508" height="720" alt="Screenshot 2026-07-22 115036" src="https://github.com/user-attachments/assets/6c6d5342-0bb5-493f-b45b-d05b0cd5bff6" />
 
-C:\Users\acer\OneDrive\Pictures\Screenshots\Screenshot 2026-07-22 115036.png
 ________________________________________
 # IP Addressing Table (if applicable)
 Device Name	Interface	IP Address	Subnet Mask
@@ -38,7 +38,8 @@ For Router Configuration (CLI):<br>
 
 ________________________________________
 # Output (Screenshots / Ping Results)
-C:\Users\acer\OneDrive\Pictures\Screenshots\Screenshot 2026-07-22 114801.png
+<img width="1919" height="1199" alt="Screenshot 2026-07-22 114801" src="https://github.com/user-attachments/assets/276a1d27-3ec1-4c52-949d-0170abeeef01" />
+
 # Result
 “Successfully configured and verified basic LAN communication between two PCs using a switch in Cisco Packet Tracer.”
 	
